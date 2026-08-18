@@ -87,9 +87,23 @@ Then open http://localhost:3000 in your browser.
 ## Screenshots
 Add screenshots showing:
 1. GitHub repository
+   <img width="1904" height="874" alt="image" src="https://github.com/user-attachments/assets/57093a54-619f-412a-85d9-720211d8879b" />
+
 2. Dockerfile
+   <img width="1355" height="779" alt="image" src="https://github.com/user-attachments/assets/b4dda588-4016-43e1-91da-03ff46612250" />
+
 3. Docker image (`docker images`)
+   <img width="1304" height="392" alt="image" src="https://github.com/user-attachments/assets/cedde83c-fc76-4fd5-808b-7bcd4245c870" />
+
 4. Running container (`docker ps`)
+   <img width="1460" height="169" alt="image" src="https://github.com/user-attachments/assets/8c7b928b-43f2-449b-88ad-2a4ddecf85cc" />
+
 5. Application in browser
+    <img width="1212" height="850" alt="image" src="https://github.com/user-attachments/assets/ce2cae46-bb1b-44b8-83fa-4cd93d50c693" />
+
 6. Docker Hub repository
+    <img width="1850" height="758" alt="image" src="https://github.com/user-attachments/assets/5c7daffb-1fe1-43d2-912e-4e7edf3e9461" />
+
 7. Docker pull and run from Docker Hub
+    <img width="1465" height="656" alt="image" src="https://github.com/user-attachments/assets/aab28e12-9796-46ae-bc81-b5e87c9022af" />
+

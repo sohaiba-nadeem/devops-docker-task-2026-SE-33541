@@ -1,0 +1,12 @@
+{
+  "name": "devops-docker-task-2026-se-33541",
+  "version": "1.0.0",
+  "description": "DevOps Docker Task - Student info app running inside a Docker container",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
